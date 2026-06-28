@@ -1,0 +1,29 @@
+{
+  "extends": [
+    "development"
+  ],
+  "hints": {
+    "compat-api/html": [
+      "default",
+      {
+        "ignore": [
+          "img[fetchpriority]",
+          "iframe[referrerpolicy=no-referrer-when-downgrade]",
+          "meta[name=theme-color]"
+        ]
+      }
+    ],
+    "no-inline-styles": "off",
+    "compat-api/css": [
+      "default",
+      {
+        "ignore": [
+          "text-wrap",
+          "scrollbar-width",
+          "scrollbar-width: none",
+          "min-height: auto"
+        ]
+      }
+    ]
+  }
+}
